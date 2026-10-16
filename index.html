@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Notes</title></head>
+<body><textarea id="note" rows="20" cols="60"></textarea>
+<script>
+const note = document.getElementById("note");
+note.value = localStorage.note || "";
+note.oninput = () => { localStorage.note = note.value; };
+</script></body>
+</html>
